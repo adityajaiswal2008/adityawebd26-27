@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Student Registration</title>
+
+    <style>
+        body {
+            background-color: rgb(173, 181, 230);
+            font-family: system-ui, sans-serif;
+        }
+
+        h1 {
+            text-align: center;
+            color: darkblue;
+        }
+
+        .form-card {
+            max-width: 420px;
+            margin: 2rem auto;
+            padding: 2rem;
+            background: #fcdcf9;
+            border-radius: 12px;
+            display: grid;
+            gap: 1rem;
+            font-family: system-ui, sans-serif;
+        }
+
+        .form-card input[type="text"],
+        .form-card input[type="email"],
+        .form-card input[type="password"],
+        .form-card select {
+            width: 100%;
+            padding: 0.6rem;
+            margin-top: 0.35rem;
+            border: 1px solid #cbd5e1;
+            border-radius: 6px;
+            background: #fff;
+            box-sizing: border-box;
+        }
+
+        .form-card button {
+            padding: 15px;
+            border: 0;
+            border-radius: 8px;
+            background: blue;
+            color: #fff;
+            font-size: 22px;
+            font-weight: 600;
+            cursor: pointer;
+        }
+
+        .form-card button:hover {
+            background: darkblue;
+        }
+    </style>
+</head>
+
+<body>
+
+    <hr>
+
+    <h1>Student Registration Form</h1>
+
+    <form class="form-card" action="submit.html" method="post">
+
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name"
+            placeholder="Enter name" required>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email"
+            placeholder="Enter email" required>
+
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password"
+            placeholder="Enter password" required>
+
+        <label>Gender:</label>
+        <div>
+            <input type="radio" name="gender" value="Male"> Male
+            <input type="radio" name="gender" value="Female"> Female
+        </div>
+
+        <label for="course">Course:</label>
+        <select name="course" id="course" required>
+            <option value="">Select Course</option>
+            <option value="B.Tech">B.Tech</option>
+            <option value="BBA">BBA</option>
+            <option value="BCA">BCA</option>
+            <option value="MBA">MBA</option>
+        </select>
+
+        <div>
+            <input type="checkbox" name="terms" id="terms" required>
+            <label for="terms">
+                I agree to the terms and conditions
+            </label>
+        </div>
+
+        <button type="submit">REGISTER</button>
+
+    </form>
+
+</body>
+</html>
